@@ -285,3 +285,11 @@ The merge that makes ProRAW clean occurs inside Apple’s pipeline, before any a
 - \[12\] Apple Developer Forums, “Working with kCVPixelFormatType_96VersatileBayerPacked12”, reply by lordetrovador. Post by lordetrovador, 2026: unpacked these 12-bit buffers with Metal (4224×3024, iPhone 17 Pro Max). One developer’s report, not confirmed by Apple; Apple does not document the layout. [developer.apple.com/forums/thread/824895](https://developer.apple.com/forums/thread/824895)
 
 All measurements come from tests on one iPhone 17 Pro Max with iOS 27. The data comes from capture logs and decoded test shots, not from a lab.
+
+## Licence
+
+© 2026 MONOPROXY PTY LTD. The text and the pictures of this repository are under the [Creative Commons Attribution-NoDerivatives 4.0 International licence](https://creativecommons.org/licenses/by-nd/4.0/) (CC BY-ND 4.0). The full text is in the file LICENSE.
+
+You can copy and publish this article in any medium, also for commercial use. Give the credit "M-MODE Field Notes, m-mode.cam" with a link to <https://m-mode.cam/resources/field-notes/raw-8-raw-9-proraw>. Do not publish a changed version.
+
+M-MODE is a trademark of MONOPROXY PTY LTD. The licence does not include the name or the logo.
